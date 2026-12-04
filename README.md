@@ -19,6 +19,9 @@ This adapter integrated Noolite-F device into iobroker
 
 ## Changelog
 
+### **WORK IN PROGRESS**
+* (@GermanBluefox) The used serial port is reported to js-controller 8, which warns when a port is used twice
+
 ### 0.0.1
 * (Pavel Tsytovich) initial release. Base function for Noolite-F protocol
 

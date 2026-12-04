@@ -18,6 +18,7 @@ const Helper = require('./lib/helpers');
 const InputDevices = require('./lib/inputDevices');
 const Binding = require('./lib/bindingDevice');
 const OutputDevices = require('./lib/outputDevices');
+const { registerUsedResource } = require('./lib/usedResources');
 
 
 
@@ -70,6 +71,7 @@ class Noolitef extends utils.Adapter {
 			
 			
 		}).then(() => {
+			registerUsedResource(this, 'serialPort', { port: this.config.devpath }).catch(() => {});
 			
 			this.parser = this.serialport.pipe(new SerialPort.parsers.ByteLength({length: 17}));
 			this.controller = new MTRF64Driver.Controller(this.serialport,this.parser);
