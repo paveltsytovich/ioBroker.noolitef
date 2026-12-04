@@ -63,6 +63,7 @@
 		"readme": "https://github.com/paveltsytovich/ioBroker.noolitef/blob/master/README.md",
 		"loglevel": "info",
 		"mode": "daemon",
+		"declareUsedResources": true,
 		"type": "hardware",
 		"compact": true,
 		"materialize": true,
